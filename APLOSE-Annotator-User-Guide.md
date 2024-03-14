@@ -1,5 +1,3 @@
-# APLOSE Annotator User Guide
-
 ## Application overview
 
 ### Login
