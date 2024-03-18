@@ -51,3 +51,20 @@ You can then look for the “Confidence indicators” in the “API” block and
 For each indicator you must fill the label, the level and the associated set that you have just created. You can define an indicator as the default one for your set by checking the “is default” checkbox. 
 
 ![Confidence indicator form](https://github.com/Project-OSmOSE/osmose-app/assets/150901577/160ae1ca-0503-4629-8496-d298157fc7c5)
+
+
+
+## Create an annotation campaign
+
+In the menu on the left side, open the “Annotation campaigns” link: 
+
+![Annotation campaign link](https://github.com/Project-OSmOSE/osmose-app/assets/150901577/7c126b35-0b24-4318-b40d-1ec41b402eeb)
+
+In the bottom of Dataset’s page, click on the “New annotation campaign” button. 
+
+You can fill in the form with your campaign name, select the annotation set and, optionally, the confidence indicator set. Set the “Annotation mode” as “whole file” and add the annotators for your campaign. You can then define the number of annotators you want to annotate each file and set the “wanted distribution method for files amongst annotators” as “sequential”. 
+
+![Create annotation campaign form](https://github.com/Project-OSmOSE/osmose-app/assets/150901577/7953515c-5322-4e2e-b026-9fab9b48cd35)
+
+After submitting your new campaign, it should appear in the “Annotation campaigns” list. 
+
