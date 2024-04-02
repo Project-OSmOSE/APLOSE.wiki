@@ -11,4 +11,4 @@ To help you understand the terms used in APLOSE you can read its [Terminology](.
 
 ## Annotator
 
-See the [Annotator user guide](./APLOSE-Annotator-User-Guide)
+See the [Annotator user guide](./Annotator-User-Guide)
