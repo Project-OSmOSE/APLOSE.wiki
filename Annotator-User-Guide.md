@@ -94,6 +94,13 @@ Note that only selected presence tag can be used to annotate box.
 
 ![Create a box tag](https://github.com/Project-OSmOSE/osmose-app/assets/150901577/1b8904db-817a-4a9e-9d4a-9dff826497a0)
 
+### Define your confidence
+
+![Confidence bloc](https://github.com/Project-OSmOSE/osmose-app/assets/150901577/54ac8b64-6325-453b-9ddf-c0a913b15d16)
+
+If your campaign has confidence indicators, you can define the level of confidence you have in your annotation.
+
+
 ### Selected annotation
 
 The selected annotation block gives precise details about the annotation: start and end time, min and max frequency.
