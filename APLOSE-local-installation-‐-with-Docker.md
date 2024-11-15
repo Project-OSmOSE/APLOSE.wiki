@@ -44,3 +44,44 @@ To access the audio files and spectrogram, APLOSE mount the volume where the dat
 For development purpose we use a `/volumes/datawork` folder in the project root folder. This can be changed at any moment. Just be sure to update it both in front and back services.
 
 _The format for volume mount is [local mount]:[container mount], only the local mount should be changed._ 
+
+
+
+## Run
+
+To run the application, execute:
+```shell
+docker-compose up -d --build
+```
+It can take some time before the containers have fully started. All the 4 containers should have a "Up" status before continuing. You can check the status with the `docker-compose ps` command
+
+In order to access APLOSE you will need to create a first user:
+```shell
+docker-compose exec osmose_back poetry run ./manage.py createsuperuser
+```
+
+APLOSE should then be available on https://localhost/app/
+
+If you need to add extra user, it will be in the administration site at https://localhost/backend/admin/
+
+The created superuser can access both APLOSE and its administration site.
+
+
+## Run
+
+To run the application, execute:
+```shell
+docker-compose up -d --build
+```
+It can take some time before the containers have fully started. All the 4 containers should have a "Up" status before continuing. You can check the status with the `docker-compose ps` command
+
+In order to access APLOSE you will need to create a first user:
+```shell
+docker-compose exec osmose_back poetry run ./manage.py createsuperuser
+```
+
+APLOSE should then be available on https://localhost/app/
+
+If you need to add extra user, it will be in the administration site at https://localhost/backend/admin/
+
+The created superuser can access both APLOSE and its administration site.
