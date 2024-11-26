@@ -51,8 +51,9 @@ _The format for volume mount is [local mount]:[container mount], only the local 
 
 To run the application, execute:
 ```shell
-docker-compose up -d --build
+docker compose up -d --build
 ```
+If your use a different environment file than ".env", you can specify it using `docker compose --env-file [my.env] up -d --build`. 
 It can take some time before the containers have fully started. All the 4 containers should have a "Up" status before continuing. You can check the status with the `docker-compose ps` command
 
 In order to access APLOSE you will need to create a first user:
