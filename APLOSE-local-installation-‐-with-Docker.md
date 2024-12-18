@@ -59,7 +59,7 @@ It can take some time before the containers have fully started. All the 4 contai
 
 In order to access APLOSE you will need to create a first user:
 ```shell
-docker-compose exec osmose_back poetry run ./manage.py createsuperuser
+docker-compose exec osmose_back poetry run python ./manage.py createsuperuser
 ```
 
 APLOSE should then be available on https://localhost/app/
